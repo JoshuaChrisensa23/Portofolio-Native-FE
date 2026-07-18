@@ -1,0 +1,53 @@
+<nav class="max-w-7xl mx-auto flex items-center justify-between bg-white/80 dark:bg-[#0e1035]/60 backdrop-blur-xl border border-brand-pastel/30 dark:border-brand-pastel/15 rounded-2xl px-6 py-3 shadow-lg shadow-brand-primary/5 dark:shadow-black/20 transition-all duration-300">
+  <!-- Logo / Brand -->
+  <a href="#about" class="flex items-center gap-2 group cursor-pointer">
+    <div class="h-10 w-10 rounded-xl bg-gradient-to-tr from-brand-deep to-brand-primary dark:from-brand-primary dark:to-brand-blue flex items-center justify-center shadow-md shadow-brand-primary/20 group-hover:scale-105 transition-transform duration-300">
+      <span class="text-white font-bold text-lg tracking-wider">P</span>
+    </div>
+    <div class="flex flex-col">
+      <span class="text-brand-deep dark:text-brand-light font-semibold text-sm leading-none tracking-tight">Joshua Portfolio</span>
+      <span class="text-brand-primary dark:text-brand-pastel text-[10px] font-medium tracking-widest mt-1">MICRO-FE</span>
+    </div>
+  </a>
+
+  <!-- Nav Links (Desktop) -->
+  <div class="hidden md:flex items-center gap-1 relative py-1 px-1 bg-brand-light/30 dark:bg-brand-deep/20 rounded-xl border border-brand-pastel/30 dark:border-brand-pastel/10">
+    <div id="nav-indicator" class="absolute h-8 bg-gradient-to-r from-brand-deep/10 to-brand-primary/10 dark:from-brand-primary/20 dark:to-brand-blue/20 border border-brand-primary/20 dark:border-brand-blue/30 rounded-lg transition-opacity duration-300 opacity-0 pointer-events-none"></div>
+    
+    <a href="#about" data-route="about" class="nav-link relative px-4 py-1.5 text-xs font-semibold uppercase tracking-wider text-brand-primary dark:text-brand-pastel hover:text-brand-deep dark:hover:text-white rounded-lg transition-colors duration-200 z-10">About</a>
+    <!-- <a href="#skills" data-route="skills" class="nav-link relative px-4 py-1.5 text-xs font-semibold uppercase tracking-wider text-brand-primary dark:text-brand-pastel hover:text-brand-deep dark:hover:text-white rounded-lg transition-colors duration-200 z-10">Skills</a> -->
+    <a href="#experience" data-route="experience" class="nav-link relative px-4 py-1.5 text-xs font-semibold uppercase tracking-wider text-brand-primary dark:text-brand-pastel hover:text-brand-deep dark:hover:text-white rounded-lg transition-colors duration-200 z-10">Experience</a>
+    <a href="#contact" data-route="contact" class="nav-link relative px-4 py-1.5 text-xs font-semibold uppercase tracking-wider text-brand-primary dark:text-brand-pastel hover:text-brand-deep dark:hover:text-white rounded-lg transition-colors duration-200 z-10">Contact</a>
+  </div>
+
+  <!-- Socials / Button -->
+  <div class="flex items-center gap-3">
+    <!-- Theme Toggle Button -->
+    <button id="theme-toggle" class="p-2 rounded-xl border border-brand-pastel/30 dark:border-brand-pastel/15 bg-brand-light/30 dark:bg-brand-deep/30 hover:bg-brand-light/50 dark:hover:bg-brand-deep/50 text-brand-primary dark:text-brand-pastel hover:text-brand-deep dark:hover:text-white transition-all duration-300" aria-label="Toggle Theme">
+      <!-- Sun icon (visible in dark mode) -->
+      <i class="fa-solid fa-sun text-sm hidden dark:inline-block"></i>
+      <!-- Moon icon (visible in light mode) -->
+      <i class="fa-solid fa-moon text-sm inline-block dark:hidden"></i>
+    </button>
+
+    <a href="#contact" class="relative group overflow-hidden px-4 py-2 text-xs font-semibold uppercase tracking-wider rounded-xl bg-gradient-to-r from-brand-deep to-brand-primary dark:from-brand-primary dark:to-brand-blue text-white shadow-md shadow-brand-primary/10 dark:shadow-black/10 hover:shadow-brand-primary/30 dark:hover:shadow-brand-blue/30 transition-all duration-300">
+      <span class="relative z-10">Hire Me</span>
+      <div class="absolute inset-0 bg-white/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+    </a>
+    
+    <!-- Mobile Menu Button -->
+    <button id="mobile-menu-btn" class="md:hidden p-2 text-brand-primary dark:text-brand-pastel hover:text-brand-deep dark:hover:text-white hover:bg-brand-light/40 dark:hover:bg-brand-deep/40 rounded-xl transition-colors duration-200">
+      <i class="fa-solid fa-bars text-lg"></i>
+    </button>
+  </div>
+</nav>
+
+<!-- Mobile Dropdown Menu -->
+<div id="mobile-menu" class="hidden md:hidden mt-2 bg-white/95 dark:bg-[#0e1035]/90 backdrop-blur-xl border border-brand-pastel/30 dark:border-brand-pastel/15 rounded-2xl p-4 shadow-xl">
+  <div class="flex flex-col gap-2">
+    <a href="#about" class="mobile-nav-link px-4 py-2.5 rounded-xl text-sm font-medium text-brand-primary dark:text-brand-pastel hover:text-brand-deep hover:bg-brand-light/40 dark:hover:text-white dark:hover:bg-brand-deep/40 transition-all duration-200">About</a>
+    <a href="#skills" class="mobile-nav-link px-4 py-2.5 rounded-xl text-sm font-medium text-brand-primary dark:text-brand-pastel hover:text-brand-deep hover:bg-brand-light/40 dark:hover:text-white dark:hover:bg-brand-deep/40 transition-all duration-200">Skills</a>
+    <a href="#experience" class="mobile-nav-link px-4 py-2.5 rounded-xl text-sm font-medium text-brand-primary dark:text-brand-pastel hover:text-brand-deep hover:bg-brand-light/40 dark:hover:text-white dark:hover:bg-brand-deep/40 transition-all duration-200">Experience</a>
+    <a href="#contact" class="mobile-nav-link px-4 py-2.5 rounded-xl text-sm font-medium text-brand-primary dark:text-brand-pastel hover:text-brand-deep hover:bg-brand-light/40 dark:hover:text-white dark:hover:bg-brand-deep/40 transition-all duration-200">Contact</a>
+  </div>
+</div>
