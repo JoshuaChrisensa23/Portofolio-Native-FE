@@ -5,24 +5,34 @@
 
   <!-- Center Content -->
   <div class="z-10 flex flex-col items-center space-y-6">
-    <!-- Spinning Outer Circle & Inner Glow -->
-    <div class="relative h-20 w-20 flex items-center justify-center">
-      <!-- Spin Ring -->
-      <div id="spinner-ring" class="absolute inset-0 rounded-full border-4 border-brand-pastel/10 border-t-brand-primary border-r-brand-blue animate-spin duration-1000"></div>
-      <!-- Logo Letter -->
-      <span class="text-3xl font-bold text-white font-display tracking-wider">P</span>
+    <!-- WiFi Searching Animation Icon -->
+    <div class="relative h-24 w-24 flex items-center justify-center">
+      <!-- Glow effect -->
+      <div class="absolute inset-0 bg-brand-primary/20 rounded-full blur-xl animate-pulse"></div>
+
+      <!-- WiFi SVG -->
+      <svg id="wifi-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="w-16 h-16 text-brand-pastel z-10 transition-colors duration-300">
+        <!-- Dot -->
+        <circle cx="12" cy="20" r="1.25" id="wifi-dot" class="fill-current stroke-0 text-brand-primary transition-colors duration-300" style="opacity: 0.3;"></circle>
+        <!-- Wave 1 (Inner) -->
+        <path d="M8.58 16.11a6 6 0 0 1 6.84 0" id="wifi-wave-inner" class="transition-colors duration-300" style="opacity: 0.3;"></path>
+        <!-- Wave 2 (Middle) -->
+        <path d="M5 12.55a11 11 0 0 1 14.08 0" id="wifi-wave-middle" class="transition-colors duration-300" style="opacity: 0.3;"></path>
+        <!-- Wave 3 (Outer) -->
+        <path d="M1.42 9a16 16 0 0 1 21.16 0" id="wifi-wave-outer" class="transition-colors duration-300" style="opacity: 0.3;"></path>
+      </svg>
     </div>
 
     <!-- Title / Branding -->
     <div class="text-center space-y-1">
       <h2 id="loading-title" class="text-white font-bold text-lg tracking-wider font-display">JOSHUA PORTFOLIO</h2>
-      <p id="loading-subtitle" class="text-brand-pastel text-[10px] font-medium tracking-widest uppercase">Initializing Portfolio Experience</p>
+      <p id="loading-subtitle" class="text-brand-pastel text-[10px] font-medium tracking-widest uppercase">Searching connection...</p>
     </div>
 
     <!-- Progress Bar Area -->
     <div class="w-64 space-y-2">
       <div class="flex justify-between items-center text-[10px] font-bold text-brand-pastel">
-        <span class="uppercase tracking-widest">LOADING</span>
+        <span id="loading-status-text" class="uppercase tracking-widest">CONNECTING</span>
         <span id="loading-percent">0%</span>
       </div>
       <div class="h-1.5 w-full bg-brand-deep/30 rounded-full border border-brand-pastel/10 overflow-hidden">

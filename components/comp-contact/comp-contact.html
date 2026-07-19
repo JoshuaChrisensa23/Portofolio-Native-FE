@@ -1,13 +1,146 @@
-<div class="max-w-xl mx-auto">
-  <div id="contact-container" class="bg-white dark:bg-[#0e1035]/40 backdrop-blur-xl border border-brand-pastel/30 dark:border-brand-pastel/15 rounded-3xl p-8 space-y-6 shadow-xl relative overflow-hidden transition-all duration-300">
-    
+<div
+  class="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8 items-stretch"
+>
+  <!-- Left Side: Contact Information Cards -->
+  <div
+    id="contact-info-container"
+    class="bg-white dark:bg-[#0e1035]/40 backdrop-blur-xl border border-brand-pastel/30 dark:border-brand-pastel/15 rounded-3xl p-8 space-y-6 shadow-xl relative overflow-hidden transition-all duration-300 flex flex-col justify-between"
+  >
     <!-- Decorative glow -->
-    <div class="absolute -top-24 -right-24 w-48 h-48 bg-brand-primary/10 dark:bg-brand-primary/5 rounded-full blur-3xl pointer-events-none"></div>
-    
-    <h2 class="text-2xl font-bold text-brand-deep dark:text-brand-light tracking-tight flex items-center gap-2">
+    <div
+      class="absolute -bottom-24 -left-24 w-48 h-48 bg-brand-blue/10 dark:bg-brand-blue/5 rounded-full blur-3xl pointer-events-none"
+    ></div>
+
+    <div class="space-y-6">
+      <div class="space-y-2">
+        <h2
+          class="text-2xl font-bold text-brand-deep dark:text-brand-light tracking-tight flex items-center gap-2"
+        >
+          <span class="text-brand-primary">#</span> Contact Info
+        </h2>
+        <p
+          class="text-xs text-brand-primary dark:text-brand-pastel leading-relaxed"
+        >
+          Have an exciting project, job opportunity, or just want to say hello?
+          Choose your preferred way to reach out!
+        </p>
+      </div>
+
+      <!-- Contact List Box -->
+      <div class="space-y-4">
+        <!-- WhatsApp -->
+        <a
+          href="https://wa.me/6281234567890"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="contact-card flex items-center gap-4 p-4 rounded-2xl bg-[#f8f9fe]/80 dark:bg-brand-deep/15 border border-brand-pastel/30 dark:border-brand-pastel/10 hover:border-brand-primary/60 dark:hover:border-brand-blue/60 hover:bg-brand-light/30 dark:hover:bg-brand-deep/30 transition-all duration-300 group"
+        >
+          <div
+            class="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-emerald-500/10 text-emerald-500 group-hover:scale-110 transition-transform duration-300"
+          >
+            <i class="fa-brands fa-whatsapp text-lg"></i>
+          </div>
+          <div class="space-y-0.5">
+            <span
+              class="block text-[10px] font-bold text-brand-primary dark:text-brand-pastel uppercase tracking-wider"
+              >WhatsApp</span
+            >
+            <span
+              class="block text-xs font-semibold text-brand-deep dark:text-brand-light"
+              >+62 877-9725-4746</span
+            >
+          </div>
+        </a>
+
+        <!-- Instagram -->
+        <a
+          href="https://instagram.com/joshua.chrisensa"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="contact-card flex items-center gap-4 p-4 rounded-2xl bg-[#f8f9fe]/80 dark:bg-brand-deep/15 border border-brand-pastel/30 dark:border-brand-pastel/10 hover:border-brand-primary/60 dark:hover:border-brand-blue/60 hover:bg-brand-light/30 dark:hover:bg-brand-deep/30 transition-all duration-300 group"
+        >
+          <div
+            class="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-pink-500/10 text-pink-500 group-hover:scale-110 transition-transform duration-300"
+          >
+            <i class="fa-brands fa-instagram text-lg"></i>
+          </div>
+          <div class="space-y-0.5">
+            <span
+              class="block text-[10px] font-bold text-brand-primary dark:text-brand-pastel uppercase tracking-wider"
+              >Instagram</span
+            >
+            <span
+              class="block text-xs font-semibold text-brand-deep dark:text-brand-light"
+              >@Josh_tpc</span
+            >
+          </div>
+        </a>
+
+        <!-- Email -->
+        <a
+          href="mailto:joshuachrisensa@gmail.com"
+          class="contact-card flex items-center gap-4 p-4 rounded-2xl bg-[#f8f9fe]/80 dark:bg-brand-deep/15 border border-brand-pastel/30 dark:border-brand-pastel/10 hover:border-brand-primary/60 dark:hover:border-brand-blue/60 hover:bg-brand-light/30 dark:hover:bg-brand-deep/30 transition-all duration-300 group"
+        >
+          <div
+            class="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-brand-blue/10 text-brand-blue group-hover:scale-110 transition-transform duration-300"
+          >
+            <i class="fa-regular fa-envelope text-lg"></i>
+          </div>
+          <div class="space-y-0.5">
+            <span
+              class="block text-[10px] font-bold text-brand-primary dark:text-brand-pastel uppercase tracking-wider"
+              >Email Address</span
+            >
+            <span
+              class="block text-xs font-semibold text-brand-deep dark:text-brand-light"
+              >joshuachrisensa@gmail.com</span
+            >
+          </div>
+        </a>
+
+        <!-- GitHub -->
+        <a
+          href="https://github.com/JoshuaChrisensa23"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="contact-card flex items-center gap-4 p-4 rounded-2xl bg-[#f8f9fe]/80 dark:bg-brand-deep/15 border border-brand-pastel/30 dark:border-brand-pastel/10 hover:border-brand-primary/60 dark:hover:border-brand-blue/60 hover:bg-brand-light/30 dark:hover:bg-brand-deep/30 transition-all duration-300 group"
+        >
+          <div
+            class="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-purple-500/10 text-purple-500 group-hover:scale-110 transition-transform duration-300"
+          >
+            <i class="fa-brands fa-github text-lg"></i>
+          </div>
+          <div class="space-y-0.5">
+            <span
+              class="block text-[10px] font-bold text-brand-primary dark:text-brand-pastel uppercase tracking-wider"
+              >GitHub</span
+            >
+            <span
+              class="block text-xs font-semibold text-brand-deep dark:text-brand-light"
+              >JoshuaChrisensa23</span
+            >
+          </div>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Right Side: Send a Message Form -->
+  <div
+    id="contact-container"
+    class="bg-white dark:bg-[#0e1035]/40 backdrop-blur-xl border border-brand-pastel/30 dark:border-brand-pastel/15 rounded-3xl p-8 space-y-6 shadow-xl relative overflow-hidden transition-all duration-300"
+  >
+    <!-- Decorative glow -->
+    <div
+      class="absolute -top-24 -right-24 w-48 h-48 bg-brand-primary/10 dark:bg-brand-primary/5 rounded-full blur-3xl pointer-events-none"
+    ></div>
+
+    <h2
+      class="text-2xl font-bold text-brand-deep dark:text-brand-light tracking-tight flex items-center gap-2"
+    >
       <span class="text-brand-primary">#</span> Send a Message
     </h2>
-    
+
     <p class="text-xs text-brand-primary dark:text-brand-pastel">
       Got an idea, feedback, or a gig? Drop a line and let's start talking.
     </p>
@@ -15,45 +148,90 @@
     <form id="contact-form" class="space-y-6">
       <!-- Name Input -->
       <div class="form-group relative">
-        <input type="text" id="name" required class="peer w-full bg-[#f8f9fe]/85 dark:bg-brand-deep/20 border border-brand-pastel/50 dark:border-brand-pastel/15 rounded-xl px-4 py-3 text-xs text-brand-deep dark:text-brand-light placeholder-transparent focus:outline-none focus:border-brand-primary/80 dark:focus:border-brand-blue/80 focus:ring-1 focus:ring-brand-primary/20 dark:focus:ring-brand-blue/20 transition-all duration-300" />
-        <label for="name" class="absolute left-4 top-3.5 text-xs text-brand-primary/60 dark:text-brand-pastel/60 font-medium pointer-events-none transition-all duration-300 peer-placeholder-shown:text-xs peer-placeholder-shown:top-3.5 peer-focus:-top-2.5 peer-focus:text-[10px] peer-focus:text-brand-primary dark:peer-focus:text-brand-pastel peer-focus:bg-white dark:peer-focus:bg-[#0e1035] peer-focus:px-1.5 peer-[:not(:placeholder-shown)]:-top-2.5 peer-[:not(:placeholder-shown)]:text-[10px] peer-[:not(:placeholder-shown)]:text-brand-primary dark:peer-[:not(:placeholder-shown)]:text-brand-pastel peer-[:not(:placeholder-shown)]:bg-white dark:peer-[:not(:placeholder-shown)]:bg-[#0e1035] peer-[:not(:placeholder-shown)]:px-1.5">
+        <input
+          type="text"
+          id="name"
+          required
+          class="peer w-full bg-[#f8f9fe]/85 dark:bg-brand-deep/20 border border-brand-pastel/50 dark:border-brand-pastel/15 rounded-xl px-4 py-3 text-xs text-brand-deep dark:text-brand-light placeholder-transparent focus:outline-none focus:border-brand-primary/80 dark:focus:border-brand-blue/80 focus:ring-1 focus:ring-brand-primary/20 dark:focus:ring-brand-blue/20 transition-all duration-300"
+        />
+        <label
+          for="name"
+          class="absolute left-4 top-3.5 text-xs text-brand-primary/60 dark:text-brand-pastel/60 font-medium pointer-events-none transition-all duration-300 peer-placeholder-shown:text-xs peer-placeholder-shown:top-3.5 peer-focus:-top-2.5 peer-focus:text-[10px] peer-focus:text-brand-primary dark:peer-focus:text-brand-pastel peer-focus:bg-white dark:peer-focus:bg-[#0e1035] peer-focus:px-1.5 peer-[:not(:placeholder-shown)]:-top-2.5 peer-[:not(:placeholder-shown)]:text-[10px] peer-[:not(:placeholder-shown)]:text-brand-primary dark:peer-[:not(:placeholder-shown)]:text-brand-pastel peer-[:not(:placeholder-shown)]:bg-white dark:peer-[:not(:placeholder-shown)]:bg-[#0e1035] peer-[:not(:placeholder-shown)]:px-1.5"
+        >
           Full Name
         </label>
       </div>
 
       <!-- Email Input -->
       <div class="form-group relative">
-        <input type="email" id="email" required class="peer w-full bg-[#f8f9fe]/85 dark:bg-brand-deep/20 border border-brand-pastel/50 dark:border-brand-pastel/15 rounded-xl px-4 py-3 text-xs text-brand-deep dark:text-brand-light placeholder-transparent focus:outline-none focus:border-brand-primary/80 dark:focus:border-brand-blue/80 focus:ring-1 focus:ring-brand-primary/20 dark:focus:ring-brand-blue/20 transition-all duration-300" />
-        <label for="email" class="absolute left-4 top-3.5 text-xs text-brand-primary/60 dark:text-brand-pastel/60 font-medium pointer-events-none transition-all duration-300 peer-placeholder-shown:text-xs peer-placeholder-shown:top-3.5 peer-focus:-top-2.5 peer-focus:text-[10px] peer-focus:text-brand-primary dark:peer-focus:text-brand-pastel peer-focus:bg-white dark:peer-focus:bg-[#0e1035] peer-focus:px-1.5 peer-[:not(:placeholder-shown)]:-top-2.5 peer-[:not(:placeholder-shown)]:text-[10px] peer-[:not(:placeholder-shown)]:text-brand-primary dark:peer-[:not(:placeholder-shown)]:text-brand-pastel peer-[:not(:placeholder-shown)]:bg-white dark:peer-[:not(:placeholder-shown)]:bg-[#0e1035] peer-[:not(:placeholder-shown)]:px-1.5">
+        <input
+          type="email"
+          id="email"
+          required
+          class="peer w-full bg-[#f8f9fe]/85 dark:bg-brand-deep/20 border border-brand-pastel/50 dark:border-brand-pastel/15 rounded-xl px-4 py-3 text-xs text-brand-deep dark:text-brand-light placeholder-transparent focus:outline-none focus:border-brand-primary/80 dark:focus:border-brand-blue/80 focus:ring-1 focus:ring-brand-primary/20 dark:focus:ring-brand-blue/20 transition-all duration-300"
+        />
+        <label
+          for="email"
+          class="absolute left-4 top-3.5 text-xs text-brand-primary/60 dark:text-brand-pastel/60 font-medium pointer-events-none transition-all duration-300 peer-placeholder-shown:text-xs peer-placeholder-shown:top-3.5 peer-focus:-top-2.5 peer-focus:text-[10px] peer-focus:text-brand-primary dark:peer-focus:text-brand-pastel peer-focus:bg-white dark:peer-focus:bg-[#0e1035] peer-focus:px-1.5 peer-[:not(:placeholder-shown)]:-top-2.5 peer-[:not(:placeholder-shown)]:text-[10px] peer-[:not(:placeholder-shown)]:text-brand-primary dark:peer-[:not(:placeholder-shown)]:text-brand-pastel peer-[:not(:placeholder-shown)]:bg-white dark:peer-[:not(:placeholder-shown)]:bg-[#0e1035] peer-[:not(:placeholder-shown)]:px-1.5"
+        >
           Email Address
         </label>
       </div>
 
       <!-- Message Input -->
       <div class="form-group relative">
-        <textarea id="message" required rows="4" class="peer w-full bg-[#f8f9fe]/85 dark:bg-brand-deep/20 border border-brand-pastel/50 dark:border-brand-pastel/15 rounded-xl px-4 py-3 text-xs text-brand-deep dark:text-brand-light placeholder-transparent focus:outline-none focus:border-brand-primary/80 dark:focus:border-brand-blue/80 focus:ring-1 focus:ring-brand-primary/20 dark:focus:ring-brand-blue/20 transition-all duration-300 resize-none"></textarea>
-        <label for="message" class="absolute left-4 top-3.5 text-xs text-brand-primary/60 dark:text-brand-pastel/60 font-medium pointer-events-none transition-all duration-300 peer-placeholder-shown:text-xs peer-placeholder-shown:top-3.5 peer-focus:-top-2.5 peer-focus:text-[10px] peer-focus:text-brand-primary dark:peer-focus:text-brand-pastel peer-focus:bg-white dark:peer-focus:bg-[#0e1035] peer-focus:px-1.5 peer-[:not(:placeholder-shown)]:-top-2.5 peer-[:not(:placeholder-shown)]:text-[10px] peer-[:not(:placeholder-shown)]:text-brand-primary dark:peer-[:not(:placeholder-shown)]:text-brand-pastel peer-[:not(:placeholder-shown)]:bg-white dark:peer-[:not(:placeholder-shown)]:bg-[#0e1035] peer-[:not(:placeholder-shown)]:px-1.5">
+        <textarea
+          id="message"
+          required
+          rows="4"
+          class="peer w-full bg-[#f8f9fe]/85 dark:bg-brand-deep/20 border border-brand-pastel/50 dark:border-brand-pastel/15 rounded-xl px-4 py-3 text-xs text-brand-deep dark:text-brand-light placeholder-transparent focus:outline-none focus:border-brand-primary/80 dark:focus:border-brand-blue/80 focus:ring-1 focus:ring-brand-primary/20 dark:focus:ring-brand-blue/20 transition-all duration-300 resize-none"
+        ></textarea>
+        <label
+          for="message"
+          class="absolute left-4 top-3.5 text-xs text-brand-primary/60 dark:text-brand-pastel/60 font-medium pointer-events-none transition-all duration-300 peer-placeholder-shown:text-xs peer-placeholder-shown:top-3.5 peer-focus:-top-2.5 peer-focus:text-[10px] peer-focus:text-brand-primary dark:peer-focus:text-brand-pastel peer-focus:bg-white dark:peer-focus:bg-[#0e1035] peer-focus:px-1.5 peer-[:not(:placeholder-shown)]:-top-2.5 peer-[:not(:placeholder-shown)]:text-[10px] peer-[:not(:placeholder-shown)]:text-brand-primary dark:peer-[:not(:placeholder-shown)]:text-brand-pastel peer-[:not(:placeholder-shown)]:bg-white dark:peer-[:not(:placeholder-shown)]:bg-[#0e1035] peer-[:not(:placeholder-shown)]:px-1.5"
+        >
           Your Message
         </label>
       </div>
 
       <!-- Submit Button -->
-      <button type="submit" id="submit-btn" class="w-full relative group overflow-hidden py-3 rounded-xl bg-gradient-to-r from-brand-deep to-brand-primary dark:from-brand-primary dark:to-brand-blue text-xs font-bold uppercase tracking-wider text-white shadow-md shadow-brand-primary/10 hover:shadow-brand-primary/30 dark:hover:shadow-brand-blue/30 transition-all duration-300">
+      <button
+        type="submit"
+        id="submit-btn"
+        class="w-full relative group overflow-hidden py-3 rounded-xl bg-gradient-to-r from-brand-deep to-brand-primary dark:from-brand-primary dark:to-brand-blue text-xs font-bold uppercase tracking-wider text-white shadow-md shadow-brand-primary/10 hover:shadow-brand-primary/30 dark:hover:shadow-brand-blue/30 transition-all duration-300"
+      >
         <span class="btn-text relative z-10">Send Message</span>
-        <div class="absolute inset-0 bg-white/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+        <div
+          class="absolute inset-0 bg-white/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300"
+        ></div>
       </button>
     </form>
 
     <!-- Success State Layout (Hidden initially) -->
-    <div id="success-state" class="hidden absolute inset-0 bg-[#f0f2fb]/90 dark:bg-[#07081c]/90 backdrop-blur-md flex flex-col items-center justify-center p-8 text-center space-y-4">
-      <div class="success-icon h-16 w-16 rounded-full bg-emerald-500/20 border border-emerald-500 flex items-center justify-center text-emerald-400 shadow-lg shadow-emerald-500/10">
-        <i class="fa-solid fa-check text-2xl"></i>
+    <div
+      id="success-state"
+      class="hidden absolute inset-0 bg-[#f0f2fb]/90 dark:bg-[#07081c]/90 backdrop-blur-md flex flex-col items-center justify-center p-8 text-center space-y-4"
+    >
+      <div
+        class="success-icon h-16 w-16 rounded-full bg-emerald-500/20 border border-emerald-500 flex items-center justify-center text-emerald-400 shadow-lg shadow-emerald-500/10"
+      >
+        <i class="fa-regular fa-circle-check text-2xl"></i>
       </div>
-      <h3 class="text-lg font-bold text-brand-deep dark:text-brand-light tracking-tight">Message Sent!</h3>
-      <p class="text-xs text-brand-primary dark:text-brand-pastel max-w-xs leading-relaxed">
-        Thank you for reaching out. I have received your submission and will get back to you shortly.
+      <h3
+        class="text-lg font-bold text-brand-deep dark:text-brand-light tracking-tight"
+      >
+        Message Sent!
+      </h3>
+      <p
+        class="text-xs text-brand-primary dark:text-brand-pastel max-w-xs leading-relaxed"
+      >
+        Thank you for reaching out. I have received your submission and will get
+        back to you shortly.
       </p>
-      <button id="reset-btn" class="px-6 py-2 border border-brand-pastel/50 dark:border-brand-pastel/15 hover:border-brand-primary/80 dark:hover:border-brand-blue/80 rounded-xl text-xs font-bold uppercase tracking-wider text-brand-primary dark:text-brand-pastel hover:text-brand-deep dark:hover:text-white bg-brand-light/30 dark:bg-brand-deep/30 hover:bg-brand-light/50 dark:hover:bg-brand-deep/50 transition-colors duration-300">
+      <button
+        id="reset-btn"
+        class="px-6 py-2 border border-brand-pastel/50 dark:border-brand-pastel/15 hover:border-brand-primary/80 dark:hover:border-brand-blue/80 rounded-xl text-xs font-bold uppercase tracking-wider text-brand-primary dark:text-brand-pastel hover:text-brand-deep dark:hover:text-white bg-brand-light/30 dark:bg-brand-deep/30 hover:bg-brand-light/50 dark:hover:bg-brand-deep/50 transition-colors duration-300"
+      >
         Send Another
       </button>
     </div>

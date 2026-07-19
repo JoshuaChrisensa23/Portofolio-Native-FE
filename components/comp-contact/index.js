@@ -88,18 +88,28 @@ class CompContact extends HTMLElement {
 
   animateContent() {
     anime({
-      targets: '#contact-container',
+      targets: '#contact-info-container, #contact-container',
       opacity: [0, 1],
       translateY: [30, 0],
+      delay: anime.stagger(150),
       duration: 800,
       easing: 'easeOutExpo'
+    });
+
+    anime({
+      targets: '.contact-card',
+      opacity: [0, 1],
+      translateX: [-20, 0],
+      delay: anime.stagger(100, { start: 300 }),
+      duration: 600,
+      easing: 'easeOutQuad'
     });
 
     anime({
       targets: '.form-group',
       opacity: [0, 1],
       translateY: [15, 0],
-      delay: anime.stagger(100, { start: 200 }),
+      delay: anime.stagger(100, { start: 300 }),
       duration: 600,
       easing: 'easeOutQuad'
     });

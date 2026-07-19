@@ -29,7 +29,12 @@ class CompLoadingScreen extends HTMLElement {
     const percentEl = this.querySelector('#loading-percent');
     const progressBar = this.querySelector('#loading-progress-bar');
     const container = this.querySelector('#loading-screen');
-    const ring = this.querySelector('#spinner-ring');
+    const wifiDot = this.querySelector('#wifi-dot');
+    const wifiInner = this.querySelector('#wifi-wave-inner');
+    const wifiMiddle = this.querySelector('#wifi-wave-middle');
+    const wifiOuter = this.querySelector('#wifi-wave-outer');
+    const subtitleEl = this.querySelector('#loading-subtitle');
+    const statusTextEl = this.querySelector('#loading-status-text');
 
     if (!percentEl || !progressBar) {
       // Fallback cleanup if elements are missing
@@ -42,15 +47,41 @@ class CompLoadingScreen extends HTMLElement {
 
     const progressObj = { value: 0 };
 
-    // Animate spinner ring rotation speed or scale slightly
-    if (ring) {
-      anime({
-        targets: ring,
-        rotate: '360deg',
+    // Animate WiFi icon waves radiating outward
+    let wifiTimeline;
+    if (wifiDot && wifiInner && wifiMiddle && wifiOuter) {
+      wifiTimeline = anime.timeline({
         loop: true,
-        duration: 1000,
         easing: 'linear'
       });
+
+      wifiTimeline
+        .add({
+          targets: wifiDot,
+          opacity: [0.3, 1],
+          duration: 250
+        })
+        .add({
+          targets: wifiInner,
+          opacity: [0.3, 1],
+          duration: 250
+        }, '-=100')
+        .add({
+          targets: wifiMiddle,
+          opacity: [0.3, 1],
+          duration: 250
+        }, '-=100')
+        .add({
+          targets: wifiOuter,
+          opacity: [0.3, 1],
+          duration: 250
+        }, '-=100')
+        .add({
+          targets: [wifiDot, wifiInner, wifiMiddle, wifiOuter],
+          opacity: 0.3,
+          duration: 400,
+          delay: 200
+        });
     }
 
     // Animate Title and Subtitle entrance
@@ -71,21 +102,74 @@ class CompLoadingScreen extends HTMLElement {
       duration: 5500,
       easing: 'easeInOutQuad',
       update: () => {
-        percentEl.textContent = `${progressObj.value}%`;
-        progressBar.style.width = `${progressObj.value}%`;
+        const val = progressObj.value;
+        percentEl.textContent = `${val}%`;
+        progressBar.style.width = `${val}%`;
+
+        // Update statuses dynamically
+        if (subtitleEl) {
+          if (val < 25) {
+            subtitleEl.textContent = "Searching connection...";
+          } else if (val < 50) {
+            subtitleEl.textContent = "Connecting to 'Joshua-Net-5G'...";
+          } else if (val < 75) {
+            subtitleEl.textContent = "Verifying security keys...";
+          } else if (val < 100) {
+            subtitleEl.textContent = "Obtaining IP address...";
+          } else {
+            subtitleEl.textContent = "Connected!";
+          }
+        }
+
+        if (statusTextEl) {
+          if (val < 100) {
+            statusTextEl.textContent = "CONNECTING";
+          } else {
+            statusTextEl.textContent = "ONLINE";
+            statusTextEl.classList.remove('text-brand-pastel');
+            statusTextEl.classList.add('text-green-400');
+          }
+        }
       },
       complete: () => {
-        // Exit Animation
+        // Stop the scanning loop
+        if (wifiTimeline) {
+          wifiTimeline.pause();
+        }
+
+        // Set all wifi parts to fully active and change color
+        if (wifiDot) {
+          wifiDot.classList.remove('text-brand-primary');
+          wifiDot.classList.add('text-green-400');
+        }
+        [wifiInner, wifiMiddle, wifiOuter].forEach(el => {
+          if (el) {
+            el.classList.remove('text-brand-pastel');
+            el.classList.add('text-green-400');
+          }
+        });
+
         anime({
-          targets: container,
-          opacity: [1, 0],
-          translateY: [0, '-100%'],
-          duration: 1000,
-          easing: 'easeInOutExpo',
+          targets: [wifiDot, wifiInner, wifiMiddle, wifiOuter],
+          opacity: 1,
+          duration: 300,
+          easing: 'easeOutQuad',
           complete: () => {
-            // Unlock scrolling and destroy element
-            document.body.style.overflow = '';
-            this.remove();
+            // Exit Animation
+            setTimeout(() => {
+              anime({
+                targets: container,
+                opacity: [1, 0],
+                translateY: [0, '-100%'],
+                duration: 1000,
+                easing: 'easeInOutExpo',
+                complete: () => {
+                  // Unlock scrolling and destroy element
+                  document.body.style.overflow = '';
+                  this.remove();
+                }
+              });
+            }, 600);
           }
         });
       }
